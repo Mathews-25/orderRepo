@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <title>Order Management</title>
+  </head>
+  <body>
+    <div class="container">
+      <div>
+        <header>
+          <h1>Order Management</h1>
+        </header>
+
+        <main class="main-content">
+          <section class="orders-section">
+            <div class="section-header">
+              <h2>Recent Orders</h2>
+              <div class="filter-group">
+                <button class="filter-btn">All Orders</button>
+                <button class="filter-btn">Shipped</button>
+                <button class="filter-btn">Pending</button>
+                <button class="filter-btn">Cancelled</button>
+              </div>
+            </div>
+
+            <div class="orders-list">
+              <!-- Order 1 -->
+              <article class="order-card" tabindex="0">
+                <div class="order-header">
+                  <div>
+                    <div class="order-id">#ORD-2024-001</div>
+                    <div class="order-date">Oct 28, 2024 • 2:30 PM</div>
+                  </div>
+                  <span class="status-badge status-shipped">Shipped</span>
+                </div>
+
+                <div class="order-details">
+                  <div class="detail-item">
+                    <span class="detail-label">Customer</span>
+                    <span class="detail-value">Sarah Johnson</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Amount</span>
+                    <span class="detail-value">$1,249.99</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Items</span>
+                    <span class="detail-value">3 items</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Tracking</span>
+                    <span class="detail-value">TRK-98765</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Est. Delivery</span>
+                    <span class="detail-value">Nov 2, 2024</span>
+                  </div>
+                </div>
+
+                <div class="order-items">
+                  <div class="items-label">Items Ordered</div>
+                  <div class="item-list">
+                    <div class="item">Premium Wireless Headphones</div>
+                    <div class="item">USB-C Cable (2x)</div>
+                    <div class="item">Protective Case</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Order 2 -->
+              <article class="order-card" tabindex="0">
+                <div class="order-header">
+                  <div>
+                    <div class="order-id">#ORD-2024-002</div>
+                    <div class="order-date">Oct 27, 2024 • 11:15 AM</div>
+                  </div>
+                  <span class="status-badge status-pending">Pending</span>
+                </div>
+
+                <div class="order-details">
+                  <div class="detail-item">
+                    <span class="detail-label">Customer</span>
+                    <span class="detail-value">Michael Chen</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Amount</span>
+                    <span class="detail-value">$2,899.50</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Items</span>
+                    <span class="detail-value">5 items</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Tracking</span>
+                    <span class="detail-value">—</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Est. Delivery</span>
+                    <span class="detail-value">Nov 5, 2024</span>
+                  </div>
+                </div>
+
+                <div class="order-items">
+                  <div class="items-label">Items Ordered</div>
+                  <div class="item-list">
+                    <div class="item">4K Monitor 32"</div>
+                    <div class="item">Mechanical Keyboard RGB</div>
+                    <div class="item">Ergonomic Mouse</div>
+                    <div class="item">Monitor Stand</div>
+                    <div class="item">Cable Management Kit</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Order 3 -->
+              <article class="order-card" tabindex="0">
+                <div class="order-header">
+                  <div>
+                    <div class="order-id">#ORD-2024-003</div>
+                    <div class="order-date">Oct 26, 2024 • 9:45 AM</div>
+                  </div>
+                  <span class="status-badge status-shipped">Shipped</span>
+                </div>
+
+                <div class="order-details">
+                  <div class="detail-item">
+                    <span class="detail-label">Customer</span>
+                    <span class="detail-value">Emma Rodriguez</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Amount</span>
+                    <span class="detail-value">$549.99</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Items</span>
+                    <span class="detail-value">2 items</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Tracking</span>
+                    <span class="detail-value">TRK-54321</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Est. Delivery</span>
+                    <span class="detail-value">Oct 31, 2024</span>
+                  </div>
+                </div>
+
+                <div class="order-items">
+                  <div class="items-label">Items Ordered</div>
+                  <div class="item-list">
+                    <div class="item">Portable SSD 1TB</div>
+                    <div class="item">USB Hub 7-Port</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Order 4 -->
+              <article class="order-card" tabindex="0">
+                <div class="order-header">
+                  <div>
+                    <div class="order-id">#ORD-2024-004</div>
+                    <div class="order-date">Oct 25, 2024 • 3:20 PM</div>
+                  </div>
+                  <span class="status-badge status-cancelled">Cancelled</span>
+                </div>
+
+                <div class="order-details">
+                  <div class="detail-item">
+                    <span class="detail-label">Customer</span>
+                    <span class="detail-value">James Wilson</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Amount</span>
+                    <span class="detail-value">$799.99</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Items</span>
+                    <span class="detail-value">1 item</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Tracking</span>
+                    <span class="detail-value">—</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Cancelled</span>
+                    <span class="detail-value">Oct 25, 2024</span>
+                  </div>
+                </div>
+
+                <div class="order-items">
+                  <div class="items-label">Items Ordered</div>
+                  <div class="item-list">
+                    <div class="item">Laptop Stand Premium</div>
+                  </div>
+                </div>
+              </article>
+
+              <!-- Order 5 -->
+              <article class="order-card" tabindex="0">
+                <div class="order-header">
+                  <div>
+                    <div class="order-id">#ORD-2024-005</div>
+                    <div class="order-date">Oct 24, 2024 • 1:10 PM</div>
+                  </div>
+                  <span class="status-badge status-shipped">Shipped</span>
+                </div>
+
+                <div class="order-details">
+                  <div class="detail-item">
+                    <span class="detail-label">Customer</span>
+                    <span class="detail-value">Lisa Anderson</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Amount</span>
+                    <span class="detail-value">$1,599.00</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Items</span>
+                    <span class="detail-value">4 items</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Tracking</span>
+                    <span class="detail-value">TRK-11223</span>
+                  </div>
+                  <div class="detail-item">
+                    <span class="detail-label">Est. Delivery</span>
+                    <span class="detail-value">Nov 1, 2024</span>
+                  </div>
+                </div>
+
+                <div class="order-items">
+                  <div class="items-label">Items Ordered</div>
+                  <div class="item-list">
+                    <div class="item">Webcam 4K Pro</div>
+                    <div class="item">Microphone Studio</div>
+                    <div class="item">Ring Light LED</div>
+                    <div class="item">Boom Arm</div>
+                  </div>
+                </div>
+              </article>
+            </div>
+          </section>
+        </main>
+      </div>
+
+      <!-- Sidebar -->
+      <aside class="sidebar">
+        <section class="sidebar-section">
+          <h3 class="sidebar-title">Customer Info</h3>
+          <div class="customer-card">
+            <div class="customer-avatar">SJ</div>
+            <div class="customer-name">Sarah Johnson</div>
+            <div class="customer-email">sarah.johnson@email.com</div>
+            <div class="customer-info">
+              <div class="info-row">
+                <span class="info-label">Total Orders</span>
+                <span class="info-value">12</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Total Spent</span>
+                <span class="info-value">$8,450</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Member Since</span>
+                <span class="info-value">Jan 2023</span>
+              </div>
+              <div class="info-row">
+                <span class="info-label">Status</span>
+                <span class="info-value">Premium</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sidebar-section">
+          <h3 class="sidebar-title">Shipping Address</h3>
+          <div class="customer-card">
+            <div class="customer-info">
+              <div
+                style="
+                  color: var(--text-primary);
+                  font-size: 0.9rem;
+                  line-height: 1.5;
+                "
+              >
+                <strong>Sarah Johnson</strong><br />
+                1234 Oak Street<br />
+                San Francisco, CA 94102<br />
+                United States<br />
+                <br />
+                <strong>Phone:</strong> +1 (555) 123-4567
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="sidebar-section">
+          <h3 class="sidebar-title">Quick Actions</h3>
+          <button class="action-btn">View Profile</button>
+          <button class="action-btn">Send Message</button>
+          <button class="action-btn">Print Invoice</button>
+        </section>
+      </aside>
+    </div>
+  </body>
+</html>
